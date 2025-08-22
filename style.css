@@ -1,0 +1,127 @@
+.main01{
+    background-color: brown;
+    overflow: auto;
+}
+.img{
+    width: 4rem;
+    height: 4rem;
+    border: 1px;
+    border-radius: 30px;
+    float: left;
+}
+h3{
+    margin-left: 10px;
+    float: left;
+    font-family: Arial black;
+}
+nav{
+    float: right;
+}
+nav ul{
+    list-style: none;
+}
+nav ul li{
+    display: inline;
+}
+nav ul li a{
+    text-align: center;
+    color: aliceblue;
+    margin: 10px 10px 10px 10px;
+    font-size: 15px;
+}
+nav ul li a:hover{
+    color: #fff;
+    padding: 5px 20px;
+    font-size: 18px;
+    text-decoration: none;
+    border: 1px solid #fff;
+    transition: .3s ease;
+}
+
+.main2{
+    width: 1365px;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    width: 1365px;
+    font-family: sans-serif;
+    text-align: center;
+    background-image: url(badullaati.jpg);
+    background-repeat: no-repeat;
+
+}
+.courses{
+    text-align: center;
+    text-decoration: rgb(8,8,8);
+}
+.logo{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    display: flex;
+    justify-content: space-between;
+}
+footer{
+    background-color: black;
+    overflow: auto;
+    margin-bottom: 0px;
+
+}
+.main3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+
+}
+.img2{
+    width: 2rem;
+    height: 2rem;
+    float: left;
+
+}
+h4{
+    color: aliceblue;
+    margin-left: 3px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.text{
+    text-align: center;
+    
+}
+#p1{
+    color: antiquewhite;
+    background-color: black;
+}
+#p2{
+    color: beige;
+    background-color: black;
+
+}
+.hnda{
+    width: 7rem;
+    height: 7rem;
+}
+.hndm{
+    width: 7rem;
+    height: 7rem;
+}
+.hnde{
+    width: 8rem;
+    height: 8rem;
+}
+.hndit{
+    width: 7rem;
+    height: 7rem;
+}
+.hndthm{
+    width: 7rem;
+    height: 7rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
